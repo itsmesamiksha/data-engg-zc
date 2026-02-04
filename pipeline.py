@@ -9,4 +9,5 @@ year = sys.argv[2]
 df.to_parquet(f'./output/pipeline_output_{month}_{year}.parquet')
 print(f'This is a test pipeline script.,month={month}')
 print(f'This is a test pipeline script.,year={year}')
+print("Dataframe:")
 
